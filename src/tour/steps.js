@@ -47,12 +47,12 @@ const PIKO = {
 const TAMPILAN = {
   target: 'ganti-tampilan',
   pose: 'tunjuk',
-  judul: { anak: 'Tombol Tampilan', remaja: 'Atur tampilan sesukamu', dewasa: 'Ganti tampilan', lansia: 'Tulisan kurang besar?' },
+  judul: { anak: 'Tombol Mode', remaja: 'Atur mode sesukamu', dewasa: 'Ganti mode', lansia: 'Tulisan kurang besar?' },
   teks: {
     anak: 'Di sini huruf bisa dibuat lebih besar atau suara dinyalakan. Minta bantuan orang tua, ya.',
     remaja: 'Ganti ukuran huruf, kontras, atau nyalakan bahasa isyarat di sini. Bisa kapan saja.',
     dewasa: 'Ubah profil, ukuran teks, kontras, suara, atau bahasa isyarat kapan saja dari tombol ini.',
-    lansia: 'Tekan tombol Tampilan untuk memperbesar tulisan atau menyalakan suara.',
+    lansia: 'Tekan tombol Mode untuk memperbesar tulisan atau menyalakan suara.',
   },
 }
 

@@ -53,7 +53,7 @@ Selecting a profile applies `PRESET[profil]` from `src/prefs/presets.js`. For ex
 - `<ForProfile only={[...]}>` for conditional blocks;
 - separate layout components when the structure differs, such as `pages/beranda/Beranda{Anak,Remaja,Dewasa,Lansia}.jsx` and `VARIAN_DBD` in `src/content/topik/dbd.jsx`.
 
-Only a few things must stay identical across profiles: the logo, the "Tampilan" and "119" header buttons, Piko's position, and the order of the queue-booking steps.
+Only a few things must stay identical across profiles: the logo, the "Mode" and "119" header buttons, Piko's position, and the order of the queue-booking steps.
 
 **Routing & focus.** `src/router.jsx` lazy-loads every page under `components/Layout.jsx`. On each route change, Layout scrolls to top, focuses `main h1`, and announces `document.title` in a live region. Every page must:
 - call `useJudulHalaman(judul)`;
@@ -70,7 +70,7 @@ Only a few things must stay identical across profiles: the logo, the "Tampilan" 
 - **Piko** (Pemandu Informasi Kesehatan Optimal) is the mascot and the help entry point on every page except onboarding (`src/piko/TombolPiko.jsx`). Below 900 px it sits raised in the middle of the bottom nav (Layout inserts it as the 3rd `<li>`, using `useLayarSempit()`); from 900 px it floats bottom-right, outside the header (the header's `backdrop-filter` would trap a fixed child). Its label is "Piko" ("Bantuan" for `lansia`).
 - Pressing Piko opens a React Aria `Menu` in a `Popover` with two chat bubbles: **Lihat Panduan** runs `useTur().mulai()`; **Tanya Piko** opens the chat. The chosen action runs only after the popover has closed and focus has returned to Piko, so closing the tour or chat restores focus there.
 
-**Tanya Piko (chat).** `src/piko/PikoProvider.jsx` holds the chat state (wrapped inside `TourProvider` in Layout) and renders `TanyaPiko.jsx`: a bottom sheet below 900 px (draggable, via `src/components/useLembar.js`, which also drives the "Tampilan" sheet), a bottom-right panel above.
+**Tanya Piko (chat).** `src/piko/PikoProvider.jsx` holds the chat state (wrapped inside `TourProvider` in Layout) and renders `TanyaPiko.jsx`: a bottom sheet below 900 px (draggable, via `src/components/useLembar.js`, which also drives the "Mode" sheet), a bottom-right panel above.
 - Answers come from `tanyaPiko({ teks, profil })` in `src/piko/jawab.js`, the single seam for the AI that comes later (`/api/tanya-piko`). For now it matches keywords and routes to existing pages that cite sources, covered by `jawab.test.js`. The UI says it is a sample version.
 - Same rule as nutrition: answers never contain health numbers. Emergency keywords are checked first and return `darurat: true` (the UI then shows a `tel:119` button). Diagnosis, prescription and dose questions are declined.
 - Every answer carries `lanjutan` (follow-up questions shown as chips under the latest answer; DBD has a sub-question tree, `SUB_DBD`) and its `topik`, which is passed back so typed follow-ups ("cara mencegahnya?") stay on topic. `jawab.test.js` walks every reachable chip per profile.

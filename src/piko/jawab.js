@@ -385,11 +385,11 @@ const TOPIK = [
   },
   {
     id: 'tampilan',
-    kunci: ['tulisan', 'huruf', 'ukuran teks', 'suara', 'dibacakan', 'kontras', 'isyarat', 'bisindo', 'tampilan', 'animasi'],
+    kunci: ['tulisan', 'huruf', 'ukuran teks', 'suara', 'dibacakan', 'kontras', 'isyarat', 'bisindo', 'tampilan', 'mode', 'animasi'],
     teks: {
-      anak: 'Tombol Tampilan ada di bagian atas. Di sana huruf bisa dibesarkan atau suara dinyalakan. Minta bantuan orang tua, ya.',
-      lansia: 'Tekan tombol Tampilan di bagian atas layar. Di sana Bapak/Ibu bisa memperbesar tulisan dan menyalakan suara yang membacakan isi halaman.',
-      semua: 'Tekan tombol Tampilan di bagian atas untuk memperbesar tulisan, menyalakan suara, menaikkan kontras, menampilkan bahasa isyarat, atau mengurangi animasi.',
+      anak: 'Tombol Mode ada di bagian atas. Di sana huruf bisa dibesarkan atau suara dinyalakan. Minta bantuan orang tua, ya.',
+      lansia: 'Tekan tombol Mode di bagian atas layar. Di sana Bapak/Ibu bisa memperbesar tulisan dan menyalakan suara yang membacakan isi halaman.',
+      semua: 'Tekan tombol Mode di bagian atas untuk memperbesar tulisan, menyalakan suara, menaikkan kontras, menampilkan bahasa isyarat, atau mengurangi animasi.',
     },
     tautan: [],
     lanjutan: {

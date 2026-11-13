@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import { Button, Dialog, DialogTrigger, Heading, Modal, ModalOverlay } from 'react-aria-components'
-import { Type, X } from 'lucide-react'
+import { SlidersHorizontal, X } from 'lucide-react'
 import AksesKontrol from './AksesKontrol.jsx'
 import ProfilPilihan from './ProfilPilihan.jsx'
 import { useLembar } from './useLembar.js'
 
-// Tombol "Ganti tampilan" di header: profil + preferensi akses.
+// Tombol "Mode" di header: profil + preferensi akses.
 // Di HP dialognya menjadi lembar yang bisa ditarik turun; Tutup, Selesai, dan Esc juga menutup lewat pegas.
 export default function ModeSwitcher() {
   const [buka, setBuka] = useState(false)
@@ -13,9 +13,9 @@ export default function ModeSwitcher() {
 
   return (
     <DialogTrigger isOpen={buka} onOpenChange={gantiBuka}>
-      <Button className="tombol tombol--kepala" data-tour="ganti-tampilan" aria-label="Ganti tampilan">
-        <Type aria-hidden="true" />
-        <span>Tampilan</span>
+      <Button className="tombol tombol--kepala" data-tour="ganti-tampilan" aria-label="Ganti mode">
+        <SlidersHorizontal aria-hidden="true" />
+        <span>Mode</span>
       </Button>
       <ModalOverlay className="lapisan-dialog" isDismissable>
         <Modal ref={pasangLembar} className="modal">
@@ -23,7 +23,7 @@ export default function ModeSwitcher() {
             {({ close }) => (
               <>
                 <div className="dialog__kepala" data-pegangan>
-                  <Heading slot="title">Ganti tampilan</Heading>
+                  <Heading slot="title">Ganti mode</Heading>
                   <Button className="tombol tombol--teks" onPress={close} aria-label="Tutup">
                     <X aria-hidden="true" />
                   </Button>

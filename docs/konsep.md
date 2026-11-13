@@ -126,7 +126,7 @@ Isi medis mengikuti Leaflet DBD 3M Plus Kementerian Kesehatan [9].
   - *claymorphism*: butuh render 3D yang berat.
 
 ### 6.2 Yang sengaja dibuat sama di semua mode
-Logo, posisi tombol **Ganti tampilan**, **119**, dan **Piko** di tengah menu bawah, serta urutan langkah antrean. Tujuannya supaya orang yang salah memilih mode, atau cucu yang membantu neneknya, tetap tahu harus menekan apa.
+Logo, posisi tombol **Mode**, **119**, dan **Piko** di tengah menu bawah, serta urutan langkah antrean. Tujuannya supaya orang yang salah memilih mode, atau cucu yang membantu neneknya, tetap tahu harus menekan apa.
 
 ## 7. Aksesibilitas (standar WCAG 2.2 AA)
 

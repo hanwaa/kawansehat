@@ -89,14 +89,34 @@
   padding: 0;
   display: grid;
   gap: var(--r3);
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
 }
 
+/* Tiap lencana jadi ubin seukuran: grid meregangkan tingginya, jadi teks pendek dan panjang tetap sama besar. */
 .lencana-anak__daftar li {
   display: flex;
   gap: var(--r3);
   align-items: center;
   margin: 0;
+  min-height: 5.5rem;
+  padding: var(--r3) var(--r4);
+  border: var(--garis) solid var(--garis-warna);
+  border-radius: var(--radius-kecil);
+  background: #fff1c9;
+}
+
+/* Basis dalam rem ikut ukuran teks: kalau ruang tak cukup, ikon pindah ke atas teks alih-alih memotong kata. */
+.lencana-anak__daftar li {
+  flex-wrap: wrap;
+}
+
+.lencana-anak__daftar li > span:last-child {
+  flex: 1 1 11rem;
+  min-width: 0;
+}
+
+[data-kontras='ya'] .lencana-anak__daftar li {
+  background: var(--permukaan);
 }
 
 .lencana-anak__daftar small {
